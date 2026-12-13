@@ -26,7 +26,7 @@ The project uses a synthetic Airtel customer dataset containing
 - Visualize customer clusters using Principal Component Analysis (PCA).
 - Perform cluster profiling to understand customer characteristics.
 - Recommend personalized marketing strategies for each customer segment.
-  [Run the notebook in Google Colab](https://colab.research.google.com/drive/1P-Jf-nSn8lsXqzcD4Vpn6p25maRwllHP?usp=sharing)
+-[Run the notebook in Google Colab](https://colab.research.google.com/drive/1P-Jf-nSn8lsXqzcD4Vpn6p25maRwllHP?usp=sharing)
 
 ## 3. Technologies Used
 
